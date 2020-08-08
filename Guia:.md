@@ -1,0 +1,1 @@
+Se deberá instalar la mas reciente versión de JAVA, se puede descargar directamente desde java.com, una vez instalado el software se debe guardar el software del programa en el disco local de la computadora, desde esa carpeta se puede ejecutar el programa y una vez que este inicie debe ingresar con el usuario y contraseña que tiene asignado.
